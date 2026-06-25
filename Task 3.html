@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Understanding HTML Links</title>
+</head>
+<body>
+
+    <header>
+        <nav>
+            <a href="index.html">Home</a> |
+            <a href="About.html">About Us</a> |
+            <a href="privacy-poicy.html">Privacy Policy</a>
+        </nav>
+
+        <h1>Understanding HTML Links</h1>
+    </header>
+
+    <main>
+        <p>
+            Hyperlinks are the backbone of the web. They allow users to navigate
+            between pages seamlessly. Below, we explore the two main types of
+            links: Absolute and Relative.
+        </p>
+
+        <h2>1. Absolute Linking</h2>
+
+        <p>
+            Absolute links point to a specific, full URL on the internet. They
+            must include the protocol (like https://) and the domain name.
+            These are typically used to link to external websites.
+        </p>
+
+        <p>
+            Example: Learn more about web development by visiting
+            <a href="https://en.wikipedia.org/wiki/HTTP" target="_blank">
+                the Wikipedia page for HTTP
+            </a>.
+        </p>
+
+        <h2>2. Relative Linking</h2>
+
+        <p>
+            Relative links point to a file relative to the current file's
+            location on the same server. They do not include the protocol
+            or domain name. These are ideal for linking pages within your
+            own website because if you change your domain name, the links
+            won't break.
+        </p>
+
+        <h3>Examples:</h3>
+        <ul>
+            <li>
+                Read our <a href="About.html">About Us</a> page to meet the team.
+            </li>
+            <li>
+                Check out our <a href="privacy-poicy.html">Privacy Policy</a> to see how we handle data.
+            </li>
+        </ul>
+    </main>
+
+    <footer>
+        <p>Contact Us: info@example.com | 980000000</p>
+    </footer>
+
+</body>
+</html>

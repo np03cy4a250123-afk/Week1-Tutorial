@@ -1,0 +1,64 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 18px;
+    line-height: 1.4;
+    color: #000;
+    background-color: #f2f2f2;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    width: 790px;
+    margin: 70px auto;
+}
+
+.sender-details {
+    text-align: center;
+    margin-bottom: 70px;
+}
+
+.sender-details h1,
+.sender-details h2 {
+    font-size: 28px;
+    font-weight: normal;
+    margin: 0 0 10px;
+}
+
+.sender-details p {
+    margin: 0;
+    font-size: 16px;
+}
+
+.letter-date {
+    margin-bottom: 40px;
+}
+
+.recipient-details {
+    margin-bottom: 40px;
+    line-height: 1.35;
+}
+
+.salutation {
+    margin-bottom: 40px;
+}
+
+.content p {
+    margin-bottom: 35px;
+}
+
+.closing {
+    margin-top: 25px;
+}
+
+.letter-signature {
+    margin-top: 45px;
+}
+
+.letter-signature em {
+    font-style: italic;
+}
+
+.name {
+    margin-top: 35px;
+}
